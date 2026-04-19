@@ -1,0 +1,24 @@
+models:
+  - name: locations
+    semantic_model:
+      enabled: true
+      name: locations_semantic_model
+    agg_time_dimension: opened_date
+    columns:
+      #entities
+      - name: location_id
+        entity:
+          type: primary
+          name: location 
+      - name: location_name
+        dimension:
+          type: categorical
+      - name: opened_date
+        granularity: day
+        dimension:
+          type: time
+    metrics:
+      - name: average_tax_rate
+        type: simple
+        agg: average
+        expr: tax_rate    

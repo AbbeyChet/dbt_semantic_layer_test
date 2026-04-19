@@ -1,0 +1,11 @@
+sources:
+    - name: jaffle_shop
+      database: raw
+      schema: jaffle_shop
+      tables:
+        - name: customers
+        - name: items
+        - name: orders
+        - name: products
+        - name: stores
+        - name: supplies
